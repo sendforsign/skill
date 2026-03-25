@@ -67,7 +67,7 @@ Upload this PDF and add a signature field on page 1
 ```
 
 ```
-Разметь этот договор и поставь плейсхолдеры на все переменные значения
+Mark up this contract and add placeholders for all variable fields
 ```
 
 ```
@@ -107,5 +107,4 @@ yum install -y poppler-utils
 ## Links
 
 - [SendForSign website](https://sendforsign.com)
-- [API documentation](https://docs.sendforsign.com)
-- [Claude Code](https://claude.ai/code)
+- [API documentation](https://about.sendforsign.com)
