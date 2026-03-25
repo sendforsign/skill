@@ -107,4 +107,4 @@ yum install -y poppler-utils
 ## Links
 
 - [SendForSign website](https://sendforsign.com)
-- [API documentation](https://about.sendforsign.com)
+- [API documentation](https://about.sendforsign.com/api-reference/introapi)
